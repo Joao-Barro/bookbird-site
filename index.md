@@ -1,4 +1,4 @@
-# FocusReader
+# Bookbird
 
 Your own EPUB books, read aloud in a natural voice that runs on your phone. Made by Tucano Labs.
 

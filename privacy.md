@@ -1,13 +1,13 @@
-# FocusReader privacy policy
+# Bookbird privacy policy
 
 Last updated: 19 December 2026
 
-FocusReader is made by Tucano Labs. This page says what the app does with your data.
+Bookbird is made by Tucano Labs. This page says what the app does with your data.
 
 
 ## The short version
 
-Your books, your summaries, your place in each book and your settings stay on your phone. FocusReader has no
+Your books, your summaries, your place in each book and your settings stay on your phone. Bookbird has no
 sign-up, no ads and no analytics. We, the makers, receive a book's text only when you pay us to summarize it, and
 we keep no copy of it.
 
@@ -22,7 +22,7 @@ download, that server sees your IP address. See the [Hugging Face privacy policy
 
 Summaries are optional. They are written only when you ask for them on a book.
 
-**With FocusReader Pro or a book credit**, the app sends the text, title and author of that book to our summary
+**With Bookbird Pro or a book credit**, the app sends the text, title and author of that book to our summary
 service. It runs on Google Cloud and uses Google's Gemini model through Vertex AI, which does not use the text to
 train its models ([Vertex AI data governance](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance)).
 The service returns the summaries to your phone and keeps no copy of the text. It keeps a record of which books
@@ -58,7 +58,7 @@ everything it stored on the phone.
 
 ## Children
 
-FocusReader is not directed at children under 13 and collects no data from anyone.
+Bookbird is not directed at children under 13 and collects no data from anyone.
 
 ## Contact
 
